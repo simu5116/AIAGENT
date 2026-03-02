@@ -1,0 +1,16 @@
+{
+  "name": "aiagent-playwright",
+  "version": "1.0.0",
+  "description": "Playwright framework for browser automation",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "latest",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "ts-node": "^10.9.2"
+  }
+}

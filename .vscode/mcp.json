@@ -1,0 +1,24 @@
+{
+	"servers": {
+		"playwright-mcp-server": {
+			"type": "stdio",
+			"command": "npx",
+			"args": [
+				"ts-node",
+				"src/server.ts"
+			]
+		},
+		"playwright": {
+			"command": "npx",
+			"args": [
+				"@playwright/mcp@latest"
+			],
+			"type": "stdio"
+		},
+		"github": {
+			"type": "http",
+			"url": "https://api.githubcopilot.com/mcp/"
+		}
+	},
+	"inputs": []
+}
